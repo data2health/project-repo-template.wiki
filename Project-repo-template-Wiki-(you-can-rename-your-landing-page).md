@@ -1,4 +1,4 @@
-Welcome to the project-repo-template wiki!
+# Welcome to the project-repo-template wiki!
 
 You can create nested documentation pages in the Github Wiki. Github Wiki is a easy way to provide users access to narrative documentation that is either rapidly changing or is not directly needed in connection with other artifacts. Documentation that is specific to an artifact such as code, is likely more useful in that same directory as an associated document. 
 
